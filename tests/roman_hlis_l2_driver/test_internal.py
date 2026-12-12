@@ -201,7 +201,7 @@ def test_mask_many(tmp_path):
                 continue  # skip if not in boundary
 
             psf = PolychromaticPSF(sca, x, y, np.array([1.58]), frame="science").compute_poly_psf(
-                postage_stamp_size=n, cycle=10, ovsamp=ov, use_filter="H"
+                postage_stamp_size=n, pupil_stamp_size=None, cycle=10, ovsamp=ov, use_filter="H", reflect=True
             )
             stamp = np.sum(
                 shift(psf, (ov * (x - xc), ov * (y - yc)), order=1, mode="constant").reshape((n, ov, n, ov)),
