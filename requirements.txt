@@ -1,7 +1,7 @@
 numpy
 scipy
 astropy
-gwcs>=1.0.3
+gwcs>=1.0.4
 galsim
 fitsio
 asdf>=5.3.1
